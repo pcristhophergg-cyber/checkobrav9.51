@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Castellón 227 | V9.5 Obra</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div id="app"></div>
+  <script src="js/data.js"></script>
+  <script src="js/roles.js"></script>
+  <script src="js/auth.js"></script>
+  <script src="js/partidas.js"></script>
+  <script src="js/departamentos.js"></script>
+  <script src="js/observaciones.js"></script>
+  <script src="js/programa-semanal.js"></script>
+  <script src="js/papas-calientes.js"></script>
+  <script src="js/comunicaciones.js"></script>
+  <script src="js/calidad.js"></script>
+  <script src="js/dashboard-admin.js"></script>
+  <script src="js/dashboard-gonzalo.js"></script>
+  <script src="js/dashboard-supervisor.js"></script>
+  <script src="js/reportes.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

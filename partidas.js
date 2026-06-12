@@ -1,0 +1,1 @@
+function getUser(id){return USERS.find(u=>u.id===id)||USERS[0]} function supervisors(){return USERS.filter(u=>u.rol==='supervisor')} function canReverse(user){return ['administrador','calidad','gonzalo'].includes(user.rol)}
